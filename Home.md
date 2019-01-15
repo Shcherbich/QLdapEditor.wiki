@@ -15,3 +15,14 @@ The system shall display the following types of attributes:
 * Octet String
 * Telephone Number
 
+### UC: Edit Entity
+
+* Create Entity
+** Select Structural ObjectClass
+* Edit Entity
+** Apply Axillary ObjectClass
+** Remove Axillary ObjectClass
+** Create Attribute
+** Delet Attribute 
+* Delete Entity
+* Delete DIT branch
