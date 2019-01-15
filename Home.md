@@ -2,7 +2,7 @@
 
 ## User stories
 
-### UC: Browse Attributes
+### [UC: Browse Attributes](https://github.com/Shcherbich/QLdapEditor/labels/UC%3A%20Browse%20Attributes)
 
 The system shall display the following types of attributes:
 * Binary
@@ -14,5 +14,4 @@ The system shall display the following types of attributes:
 * Object Identifier
 * Octet String
 * Telephone Number
-
 
