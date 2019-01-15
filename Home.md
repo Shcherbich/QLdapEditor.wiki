@@ -5,10 +5,10 @@
 ### [UC: Browse Attributes](https://github.com/Shcherbich/QLdapEditor/labels/UC%3A%20Browse%20Attributes)
 
 The system shall display the following types of attributes:
-* Binary
-* Boolean
-* Integer
-* Distinguished Name
+* Binary - as HEX string
+* Boolean - as?
+* Integer - as?
+* Distinguished Name - as?
 * Directory String
 * IA5 String
 * Object Identifier
