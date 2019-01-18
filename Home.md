@@ -1,9 +1,11 @@
 
 ### UC Attribute Display
 
-Attributes for LDAP entities might have text or binary format.
-Text attributes shall be displayed as key-value pairs.
-For Binary types, just HEX view is implemented for MVP release.
+Attributes for LDAP entities might have text or binary format
+
+Text attributes shall be displayed as key-value pairs
+
+For Binary types, just HEX view is implemented for MVP release
 
 ## User stories
 
