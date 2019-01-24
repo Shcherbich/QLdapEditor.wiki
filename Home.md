@@ -2,29 +2,28 @@
 
 ### Observe LDAP Tree
 
-Test Cases, testing, stabilization.
 
-To be accepted
-Test Cases, testing
+### Edit Single Attribute Value
 
+* Modify attribute value
+** Text
+** Generalised Time
+* Modified attribute value is saved to the server
 
-### US: Edit DIT Entry
+### Edit DIT Entry Attributes
 
 * Add attribute
 ** Dropdown with available attribute names according Entry Classes
 * Delete attribute
 ** MAY attributes can be deleted
-MUST attributes can't be deleted
-* Modify attribute value:
-* Modified DIT Entry is saved to the server
+** MUST attributes can't be deleted
 * Show objectClasses for attribute
      
-·         
-·         Edit attributes should be done according schema (MAY/MUST cases) - , 
-·         Attribute name is selected once for MAY attributes
+Edit attributes should be done according schema (MAY/MUST cases) - , 
+Attribute name is selected once for MAY attributes
 ·         
 ·         Usability improvements
-·         Editing the next attribute types: Generalized Time
+·         
 ·         Test Cases, testing
 
 
