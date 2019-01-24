@@ -5,6 +5,10 @@
 
 ### Edit Single Attribute Value
 
+Attributes of single existing entity of DIT can be edited.
+
+Editing capabilities for the attributes' names and types are restricted by selected scheme, for the attributes' values - by attribute type.
+
 * Modify attribute value
 ** Text
 ** Generalised Time
