@@ -1,5 +1,20 @@
 ## User Stories
 
+Элементы протокола LDAP
+- Schema
+- Structural objectClasses
+- Auxiliary objectClasses
+- DIT
+- DIT Entry
+- Attribute
+
+QLdapEditor предназначен для **редактирования**:
+* DIT - т.е. изменения его DIT Entries
+* DIT Entry - т.е. изменения его Auxiliary objectClasses и состав Attribute
+* DIT Entry - т.е. изменения его value
+
+QLdapEditor не редактирует Schema, Structural objectClasses и Auxiliary objectClasses, он **использует** их создания и верификации изменения объектов.
+
 ### Observe LDAP Tree
 
 
@@ -86,11 +101,55 @@ Postponed
 Observe text attributes
 To be accepted
 Test Cases, testing, stabilization
+
+
 -
 Observe binary attributes
 To be accepted
 Test Cases, testing, stabilization
+
 -
 Complex searching
 To be accepted
 Test Cases, testing, stabilization.
+
+
+### List of LDAP Attributes Type
+
+Типы не обязательные для реализации выделены италиком.
+
+|Numeric OID|Description|
+|---|---|
+|1.3.6.1.4.1.1466.115.121.1.5|Binary|
+|1.3.6.1.4.1.1466.115.121.1.6|_Bit String_|
+|1.3.6.1.4.1.1466.115.121.1.7|Boolean|
+|1.3.6.1.4.1.1466.115.121.1.8|_Certificate_|
+|1.3.6.1.4.1.1466.115.121.1.9|_Certificate List_|
+|1.3.6.1.4.1.1466.115.121.1.10|_Certificate Pair_|
+|1.3.6.1.4.1.1466.115.121.1.11|_Country String_|
+|1.3.6.1.4.1.1466.115.121.1.12|Distinguished Name|
+|1.3.6.1.4.1.1466.115.121.1.14|_Delivery Method_|
+|1.3.6.1.4.1.1466.115.121.1.15|Directory String|
+|1.3.6.1.4.1.1466.115.121.1.21|_Enhanced Guide_|
+|1.3.6.1.4.1.1466.115.121.1.22|_Facsimile Telephone Number_|
+|1.3.6.1.4.1.1466.115.121.1.23|_Fax_|
+|1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|
+|1.3.6.1.4.1.1466.115.121.1.25|_Guide_|
+|1.3.6.1.4.1.1466.115.121.1.26|IA5 String|
+|1.3.6.1.4.1.1466.115.121.1.27|Integer|
+|1.3.6.1.4.1.1466.115.121.1.28|_JPEG_|
+|1.3.6.1.4.1.1466.115.121.1.33|_MHS OR Address_|
+|1.3.6.1.4.1.1466.115.121.1.34|_Name And Optional UID_|
+|1.3.6.1.4.1.1466.115.121.1.36|_Numeric String_|
+|1.3.6.1.4.1.1466.115.121.1.38|Object Identifier|
+|1.3.6.1.4.1.1466.115.121.1.39|_Other Mailbox_|
+|1.3.6.1.4.1.1466.115.121.1.40|Octet String|
+|1.3.6.1.4.1.1466.115.121.1.41|_Postal Address_|
+|1.3.6.1.4.1.1466.115.121.1.42|_Protocol Information_|
+|1.3.6.1.4.1.1466.115.121.1.43|_Presentation Address_|
+|1.3.6.1.4.1.1466.115.121.1.44|_Printable String_|
+|1.3.6.1.4.1.1466.115.121.1.49|_Supported Algorithm_|
+|1.3.6.1.4.1.1466.115.121.1.50|Telephone Number|
+|1.3.6.1.4.1.1466.115.121.1.51|_Teletex Terminal Identifier_|
+|1.3.6.1.4.1.1466.115.121.1.52|_Telex Number_|
+|1.3.6.1.4.1.1466.115.121.1.53|_UTC Time_|
