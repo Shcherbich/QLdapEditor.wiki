@@ -1,6 +1,6 @@
-## User Stories
+## Epic
 
-Элементы протокола LDAP
+Элементы [протокола LDAP](https://www.digitalocean.com/community/tutorials/understanding-the-ldap-protocol-data-hierarchy-and-entry-components#what-is-a-directory-service)
 - Schema
 - Structural objectClasses
 - Auxiliary objectClasses
@@ -9,16 +9,42 @@
 - Attribute
 
 QLdapEditor предназначен для **редактирования**:
-* DIT - т.е. изменения его DIT Entries
-* DIT Entry - т.е. изменения его Auxiliary objectClasses и состав Attribute
-* DIT Entry - т.е. изменения его value
+* DIT - добавления и удаления DIT Entries
+* DIT Entry - изменения его Auxiliary objectClasses и состав Attributes
+* Attribute - изменения его value
 
 QLdapEditor не редактирует Schema, Structural objectClasses и Auxiliary objectClasses, он **использует** их создания и верификации изменения объектов.
 
-### Observe LDAP Tree
+## User Stories
 
+### Install application
+
+Remains:
+* Put application to the group "Utilities"
+
+
+### Connect to LDAP server
+
+Remains:
+* SSL/TLS connection types are implemented but not tested
+
+### Observe LDAP tree
+
+LDAP Tree view with icons
+
+### Observe attributes
+
+Attributes list according actual schema data
+Tooltips to attributes cells
+text
+binary - Observe binary attributes in HEX format
 
 ### Edit Single Attribute Value
+
+Simple edit of attributes values of the attribute types provided by Yahor: Binary, Boolean, Integer, Distinguished Name, Directory String, IA5 String, Object Identifier, Octet String, Telephone Number.
+Add new attribute
+Delete attribute
+Color marks for editable (black), read-only (dark gray) or changed (red) data
 
 Attributes of single existing entity of DIT can be edited.
 
@@ -28,6 +54,19 @@ Editing capabilities for the attributes' names and types are restricted by selec
 ** Text
 ** Generalised Time
 * Modified attribute value is saved to the server
+
+Remains:
+* Editing the next attribute types: Generalised Time
+* New attribute names are not checked
+* Modified data are not saved to the server
+
+
+
+### Edit single entity of LDAP tree
+
+### Complex Search
+
+Search LDAP attributes
 
 ### Edit DIT Entry Attributes
 
@@ -40,12 +79,6 @@ Editing capabilities for the attributes' names and types are restricted by selec
      
 Edit attributes should be done according schema (MAY/MUST cases) - , 
 Attribute name is selected once for MAY attributes
-·         
-·         Usability improvements
-·         
-·         Test Cases, testing
-
-
 
 ### [UC: Browse Attributes](https://github.com/Shcherbich/QLdapEditor/labels/UC%3A%20Browse%20Attributes)
 
