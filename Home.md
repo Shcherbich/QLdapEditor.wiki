@@ -1,10 +1,12 @@
 ## Epic
 
+LDAP Editor is a cross-platform desktop application (primary platform is Linux). Main purpose is LDAP directory management: browse, search, modify, create and delete objects on LDAP server. 
+
 Элементы [протокола LDAP](https://www.digitalocean.com/community/tutorials/understanding-the-ldap-protocol-data-hierarchy-and-entry-components#what-is-a-directory-service)
 - Schema
 - Structural objectClasses
 - Auxiliary objectClasses
-- DIT
+- Data Information Tree (DIT)
 - DIT Entry
 - Attribute
 
@@ -22,129 +24,78 @@ QLdapEditor не редактирует Schema, Structural objectClasses и Auxi
 Remains:
 * Put application to the group "Utilities"
 
+### Connect to LDAP Server
 
-### Connect to LDAP server
+Connect to LDAP server (simple authentication)
 
 Remains:
-* SSL/TLS connection types are implemented but not tested
+* Automatic/manual reconnect is not implemented
+* Connection is always established using server LDAP tree root instead of user-set base DN
+* SSL/TLS authentication implemented but not tested (postponed)
 
-### Observe LDAP tree
+### Observe DIT
 
-LDAP Tree view with icons
+DIT view with icons
 
-### Observe attributes
+### Observe DIT Entry
 
-Attributes list according actual schema data
+User can view list of exiting DIT Entry attributes, attributes are be displayed as list of key-value pairs.
+
+Binary attributes are displayed as HEX. 
+
 Tooltips to attributes cells
-text
-binary - Observe binary attributes in HEX format
 
-### Edit Single Attribute Value
+> А что у нас в этом Tooltip?
 
-Simple edit of attributes values of the attribute types provided by Yahor: Binary, Boolean, Integer, Distinguished Name, Directory String, IA5 String, Object Identifier, Octet String, Telephone Number.
-Add new attribute
-Delete attribute
-Color marks for editable (black), read-only (dark gray) or changed (red) data
+### Edit Attributes Value
 
-Attributes of single existing entity of DIT can be edited.
-
-Editing capabilities for the attributes' names and types are restricted by selected scheme, for the attributes' values - by attribute type.
-
-* Modify attribute value
-** Text
-** Generalised Time
-* Modified attribute value is saved to the server
-
-Remains:
-* Editing the next attribute types: Generalised Time
-* New attribute names are not checked
-* Modified data are not saved to the server
-
-
-
-### Edit single entity of LDAP tree
-
-### Complex Search
-
-Search LDAP attributes
-
-### Edit DIT Entry Attributes
-
-* Add attribute
-** Dropdown with available attribute names according Entry Classes
-* Delete attribute
-** MAY attributes can be deleted
-** MUST attributes can't be deleted
-* Show objectClasses for attribute
-     
-Edit attributes should be done according schema (MAY/MUST cases) - , 
-Attribute name is selected once for MAY attributes
-
-### [UC: Browse Attributes](https://github.com/Shcherbich/QLdapEditor/labels/UC%3A%20Browse%20Attributes)
-
-The system shall display the following types of attributes:
-* Binary - as HEX string
-* Boolean - as?
-* Integer - as?
-* Distinguished Name - as?
+User select existing DIT entity and edit values of existing attributes. Editing of the following attributes types are supported:
+* Binary
+* Boolean
+* Integer
+* Distinguished Name
 * Directory String
 * IA5 String
 * Object Identifier
 * Octet String
 * Telephone Number
 
+Editing capabilities for the attributes' values are restricted by attribute type and permission. Color mark for editable (black), read-only (dark gray) or changed (red).
 
+Modified attribute value is saved to the server.
 
-### UC: Edit Entity
+Remains:
+* Editing the next attribute types: Generalised Time
+* Modified data are not saved to the server
 
-* Create Entity
-  * Select Structural ObjectClass
-* Edit Entity
-  * Apply Axillary ObjectClass
-  * Remove Axillary ObjectClass
-  * Create Attribute
-  * Delete Attribute 
-* Delete Entity
-* Delete DIT branch
+### Edit of DIT Entry Attributes
 
+User select existing DIT Entry and able to add attribute using dropdown with names of available attribute according Entry Classes.
 
-### UC Attribute Display
+User select existing DIT Entry and able to delete attribute, MUST attributes can't be deleted.
 
-Attributes for LDAP entities might have text or binary format
+**NEW** For each attribute User view objectClass.
 
-Text attributes shall be displayed as key-value pairs
+**NEW** Quantity of attributes of the same type is restricted by multiplicity defined in the objectClass.
 
-For Binary types, just HEX view is implemented for MVP release
+Remains:
+* New attribute names are not checked???
 
+### Edit of DIT Entry Axillary ObjectClasses
 
-ll application
-To be accepted
-Test Cases, testing
--
-Connect to LDAP server (simple authentication)
-To be accepted
-Test Cases, testing
-Known limitations:
-* Automatic/manual reconnect is not implemented
-* Connection is always established using server LDAP tree root instead of user-set base DN
-Connect to LDAP server (SSL/TLS authentication)
-Postponed
--
--
-Observe text attributes
-To be accepted
-Test Cases, testing, stabilization
+User select existing DIT Entry and able to add and delete Axillary ObjectClasses.
 
+When Axillary ObjectClass is deleted its attributes are also deleted, both MUST and MAY type.
 
--
-Observe binary attributes
-To be accepted
-Test Cases, testing, stabilization
+### Edit DIT
 
--
-Complex searching
-To be accepted
-Test Cases, testing, stabilization.
+User select existing DIT Entry and able add children Entry by selection of Structural ObjectClass. List of applicable Structural ObjectClasses is defined by the schema.
+
+User select existing DIT Entry and able to delete it, in case this entry has children they are also deleted.
+
+### Complex Search
+
+Search LDAP attributes
 
 
 ### List of LDAP Attributes Type
