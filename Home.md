@@ -100,40 +100,46 @@ Search LDAP attributes
 
 ### List of LDAP Attributes Type
 
-Типы не обязательные для реализации выделены италиком.
+Attribute types supported by current version.
 
 |Numeric OID|Description|
 |---|---|
 |1.3.6.1.4.1.1466.115.121.1.5|Binary|
-|1.3.6.1.4.1.1466.115.121.1.6|**Bit String**|
 |1.3.6.1.4.1.1466.115.121.1.7|Boolean|
-|1.3.6.1.4.1.1466.115.121.1.8|**Certificate**|
-|1.3.6.1.4.1.1466.115.121.1.9|**Certificate List**|
-|1.3.6.1.4.1.1466.115.121.1.10|**Certificate Pair**|
-|1.3.6.1.4.1.1466.115.121.1.11|**Country String**|
 |1.3.6.1.4.1.1466.115.121.1.12|Distinguished Name|
-|1.3.6.1.4.1.1466.115.121.1.14|**Delivery Method**|
 |1.3.6.1.4.1.1466.115.121.1.15|Directory String|
-|1.3.6.1.4.1.1466.115.121.1.21|**Enhanced Guide**|
-|1.3.6.1.4.1.1466.115.121.1.22|**Facsimile Telephone Number**|
-|1.3.6.1.4.1.1466.115.121.1.23|**Fax**|
 |1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|
-|1.3.6.1.4.1.1466.115.121.1.25|**Guide**|
 |1.3.6.1.4.1.1466.115.121.1.26|IA5 String|
 |1.3.6.1.4.1.1466.115.121.1.27|Integer|
-|1.3.6.1.4.1.1466.115.121.1.28|**JPEG**|
-|1.3.6.1.4.1.1466.115.121.1.33|**MHS OR Address**|
-|1.3.6.1.4.1.1466.115.121.1.34|**Name And Optional UID**|
-|1.3.6.1.4.1.1466.115.121.1.36|**Numeric String**|
 |1.3.6.1.4.1.1466.115.121.1.38|Object Identifier|
-|1.3.6.1.4.1.1466.115.121.1.39|**Other Mailbox**|
 |1.3.6.1.4.1.1466.115.121.1.40|Octet String|
-|1.3.6.1.4.1.1466.115.121.1.41|**Postal Address**|
-|1.3.6.1.4.1.1466.115.121.1.42|**Protocol Information**|
-|1.3.6.1.4.1.1466.115.121.1.43|**Presentation Address**|
-|1.3.6.1.4.1.1466.115.121.1.44|**Printable String**|
-|1.3.6.1.4.1.1466.115.121.1.49|**Supported Algorithm**|
 |1.3.6.1.4.1.1466.115.121.1.50|Telephone Number|
-|1.3.6.1.4.1.1466.115.121.1.51|**Teletex Terminal Identifier**|
-|1.3.6.1.4.1.1466.115.121.1.52|**Telex Number**|
-|1.3.6.1.4.1.1466.115.121.1.53|**UTC Time**|
+
+
+Other attribute types.
+
+|Numeric OID|Description|
+|---|---|
+|1.3.6.1.4.1.1466.115.121.1.6|Bit String|
+|1.3.6.1.4.1.1466.115.121.1.8|Certificate|
+|1.3.6.1.4.1.1466.115.121.1.9|Certificate List|
+|1.3.6.1.4.1.1466.115.121.1.10|Certificate Pair|
+|1.3.6.1.4.1.1466.115.121.1.11|Country String|
+|1.3.6.1.4.1.1466.115.121.1.14|Delivery Method|
+|1.3.6.1.4.1.1466.115.121.1.21|Enhanced Guide|
+|1.3.6.1.4.1.1466.115.121.1.22|Facsimile Telephone Number|
+|1.3.6.1.4.1.1466.115.121.1.23|Fax|
+|1.3.6.1.4.1.1466.115.121.1.25|Guide|
+|1.3.6.1.4.1.1466.115.121.1.28|JPEG|
+|1.3.6.1.4.1.1466.115.121.1.33|MHS OR Address|
+|1.3.6.1.4.1.1466.115.121.1.34|Name And Optional UID|
+|1.3.6.1.4.1.1466.115.121.1.36|Numeric String|
+|1.3.6.1.4.1.1466.115.121.1.39|Other Mailbox|
+|1.3.6.1.4.1.1466.115.121.1.41|Postal Address|
+|1.3.6.1.4.1.1466.115.121.1.42|Protocol Information|
+|1.3.6.1.4.1.1466.115.121.1.43|Presentation Address|
+|1.3.6.1.4.1.1466.115.121.1.44|Printable String|
+|1.3.6.1.4.1.1466.115.121.1.49|Supported Algorithm|
+|1.3.6.1.4.1.1466.115.121.1.51|Teletex Terminal Identifier|
+|1.3.6.1.4.1.1466.115.121.1.52|Telex Number|
+|1.3.6.1.4.1.1466.115.121.1.53|UTC Time|
