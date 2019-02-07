@@ -102,18 +102,22 @@ Search LDAP attributes
 
 Attribute types supported by current version.
 
-|Numeric OID|Description|
-|---|---|
-|1.3.6.1.4.1.1466.115.121.1.5|Binary|
-|1.3.6.1.4.1.1466.115.121.1.7|Boolean|
-|1.3.6.1.4.1.1466.115.121.1.12|Distinguished Name|
-|1.3.6.1.4.1.1466.115.121.1.15|Directory String|
-|1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|
-|1.3.6.1.4.1.1466.115.121.1.26|IA5 String|
-|1.3.6.1.4.1.1466.115.121.1.27|Integer|
-|1.3.6.1.4.1.1466.115.121.1.38|Object Identifier|
-|1.3.6.1.4.1.1466.115.121.1.40|Octet String|
-|1.3.6.1.4.1.1466.115.121.1.50|Telephone Number|
+|Numeric OID|Description|Formats|
+|---|---|---|
+|1.3.6.1.4.1.1466.115.121.1.5|Binary|Binary data|
+|1.3.6.1.4.1.1466.115.121.1.7|Boolean|TRUE, FALSE|
+|1.3.6.1.4.1.1466.115.121.1.12|Distinguished Name|Sequence of attribute type and value pairs|
+|1.3.6.1.4.1.1466.115.121.1.15|Directory String|UTF-8 characters |
+|1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|yyyymmddhhmmss.ffffff (local time)
+yyyymmddhhmmss.ffffffZ (Coordinated Universal Time)
+yyyymmddhhmmss.ffffff-hhmm (Time zone west)
+yyyymmddhhmmss.ffffff+hhmm (Time zone east)
+The seconds (ss) and microseconds (ffffff) can be omitted and defaults to 0. |
+|1.3.6.1.4.1.1466.115.121.1.26|IA5 String|IA5 characters (commonly known as 7-bit ASCII)|
+|1.3.6.1.4.1.1466.115.121.1.27|Integer|+/- 62 digit integer|
+|1.3.6.1.4.1.1466.115.121.1.38|Object Identifier|Name or numeric object identifier|
+|1.3.6.1.4.1.1466.115.121.1.40|Octet String|Octet data|
+|1.3.6.1.4.1.1466.115.121.1.50|Telephone Number|Printable string (alphabetic, digits, ', (, ), +, ,, -, ., /, :, ?, and space) and "|
 
 
 Other attribute types.
