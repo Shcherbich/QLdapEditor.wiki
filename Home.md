@@ -108,11 +108,11 @@ Attribute types supported by current version.
 |1.3.6.1.4.1.1466.115.121.1.7|Boolean|TRUE, FALSE|
 |1.3.6.1.4.1.1466.115.121.1.12|Distinguished Name|Sequence of attribute type and value pairs|
 |1.3.6.1.4.1.1466.115.121.1.15|Directory String|UTF-8 characters |
-|1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|yyyymmddhhmmss.ffffff (local time)
-yyyymmddhhmmss.ffffffZ (Coordinated Universal Time)
-yyyymmddhhmmss.ffffff-hhmm (Time zone west)
-yyyymmddhhmmss.ffffff+hhmm (Time zone east)
-The seconds (ss) and microseconds (ffffff) can be omitted and defaults to 0. |
+|1.3.6.1.4.1.1466.115.121.1.24|Generalized Time|yyyymmddhhmmss.ffffff (local time)|
+|---|---|yyyymmddhhmmss.ffffffZ (Coordinated Universal Time)|
+|---|---|yyyymmddhhmmss.ffffff-hhmm (Time zone west)|
+|---|---|yyyymmddhhmmss.ffffff+hhmm (Time zone east)|
+|---|---|The seconds (ss) and microseconds (ffffff) can be omitted and defaults to 0. |
 |1.3.6.1.4.1.1466.115.121.1.26|IA5 String|IA5 characters (commonly known as 7-bit ASCII)|
 |1.3.6.1.4.1.1466.115.121.1.27|Integer|+/- 62 digit integer|
 |1.3.6.1.4.1.1466.115.121.1.38|Object Identifier|Name or numeric object identifier|
