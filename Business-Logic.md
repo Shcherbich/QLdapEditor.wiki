@@ -1,3 +1,25 @@
+### Структура системы
+
+Система состоит из набора `Applications`, которые взаимодействуют с `Servers`. `Application` состоит из набора `Widgets`, каждый из которых взаимодействует со своим `Server`. Некоторые `Servers` требуют аутентификации пользователя через пару login-password.
+
+Система взаимодействует с внешними объектами `Resources`, которые должны быть распределены между `Users`.
+
+Пользователь может работать в виртуальной среде, DVI VM Horizon, и в реальной среде - запуск `Applications` из операционной системы. При работе с VM Horizon каждый DVI Pool соответствует только одному `Application`.
+
+
+![My diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/d-markevich/Try/master/my1.puml)
+
+Администратор выбирает `Unit` и создает в нем `User`.
+
+> User пока ничего не может, он просто зарегистрирован в системе.
+
+Администратор присваивает `User` одну или несколько `Role Type`, после этого `User` может:
+* зайти в операционную систему рабочего места и запустить `Applications`, которые соответствуют `Role Types` присвоенным `User`
+* запустить VM Horizon и увидеть `Pools`, которые соответствуют `Role Types` присвоенным `User`, запустить DVI из `Pool`
+   
+
+
+
 Через VM Horizon созданы `Horizon User Group`, к ним применен наш aOB `Role Type`.
 
 [ ] Как называется `Horizon User Group`?
@@ -32,6 +54,3 @@
 > User может заголгинится в телефон используя средства Asterisk.
 
 > CCP запрашивает у привязанного WST имя текущего пользователя, запрашивает в LDAP его aOB User Phone (Asterisk)  и подключает его телефон. Запрашивает его Role, по Role получает aOB User Phone (Asterisk) и инициализирует телефон роли.
-
-
-
