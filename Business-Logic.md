@@ -7,7 +7,7 @@
 Пользователь может работать в виртуальной среде, DVI VM Horizon, и в реальной среде - запуск `Applications` из операционной системы. При работе с VM Horizon каждый DVI Pool соответствует только одному `Application`.
 
 
-![My diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/d-markevich/Try/master/my1.puml)
+![My diagram](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/Shcherbich/QLdapEditor/master/SystemLogicalArch.puml)
 
 Администратор выбирает `Unit` и создает в нем `User`.
 
