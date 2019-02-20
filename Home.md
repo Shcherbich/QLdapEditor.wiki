@@ -26,12 +26,28 @@ Remains:
 
 ### Connect to LDAP Server
 
-Connect to LDAP server (simple authentication)
+1. Connect to LDAP server (simple authentication)
+2. Automatic/manual reconnect (TCP-connection was broken) is implemented 
+3. SSL/TLS with CA Server certificate and LDAP user/password
 
-Remains:
-* Automatic/manual reconnect is not implemented
-* Connection is always established using server LDAP tree root instead of user-set base DN
-* SSL/TLS authentication implemented but not tested (postponed)
+#### Sample to configure client host: 
+##### 3.1. On Samba AD server
+Copy CA certfile from SambaAD to local strage. <br>
+By dafault, it is **ca.pem** file and <br> it is located in **/usr/local/samba/private/tls**
+##### 3.2. On client host
+For the server to be resolved by name:
+Run **sudo nano /etc/hosts**. <br>
+Add string **192.168.75.51 dc01.sc4i.local** <br>
+Save<br>
+
+Copy ca.pem to trusted location '/etc/pki/ca-trust/source/anchors/'<br>
+**sudo cp ca.pem /etc/pki/ca-trust/source/anchors/**
+
+Update host state<br>
+**sudo update-ca-trust extract**<br>
+
+Done.<br>
+Try to connect woth TLS option ...
 
 ### Observe DIT
 
